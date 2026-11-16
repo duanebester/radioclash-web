@@ -2,6 +2,7 @@ import { Card } from './Card'
 import damir from './damir.jpeg'
 import duane from './duane.jpeg'
 import john from './john.jpeg'
+import kamal from './kamal.jpeg'
 import samantha from './samantha.jpeg'
 
 export const Team = () => {
@@ -9,8 +10,8 @@ export const Team = () => {
     <div id="team" className="relative bg-white overflow-hidden">
       <div className="max-w-7xl mx-auto py-10">
         <h1 className="text-2xl text-center py-8 font-extrabold text-gray-900">Our Team</h1>
-        {/* Responsive grid: 1 column on mobile, 2 on tablet, 4 on desktop */}
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 mx-auto px-4">
+        {/* Responsive grid: 1 column on mobile, 2 on tablet, 5 on desktop */}
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-8 mx-auto px-4">
           <Card
             photo={john}
             name="John Qiao, MD"
@@ -38,6 +39,13 @@ export const Team = () => {
             title="Director of Operations"
             desc="Information Science & Technology
           Product Engineering Leader"
+          />
+          <Card
+            photo={kamal}
+            name="Kamal Ahmed"
+            title="Principal Firmware Engineer"
+            desc="Electrical Engineering, MIT
+          Software Architect, 30 Years"
           />
         </div>
       </div>
