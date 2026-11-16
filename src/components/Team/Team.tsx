@@ -42,7 +42,7 @@ export const Team = () => {
           />
           <Card
             photo={kamal}
-            name="Kamal Ahmed"
+            name="Mustafa Kamal Ahmed"
             title="Principal Firmware Engineer"
             desc="Electrical Engineering, MIT
           Software Architect, 30 Years"
