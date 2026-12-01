@@ -306,23 +306,26 @@ export const Home = () => (
     <section className="bp">
       <div className="frame">
         <div className="bpwrap">
-          <div className="bp-tags">
-            <span className="chip">Fixed zones</span>
-            <span className="chip serif">Ablation tools make clinicians work around the field.</span>
-            <span className="chip">Multi-needle spacing</span>
+          <div>
+            <p className="lab" id="ablation-challenges">
+              Challenges in ablation
+            </p>
+            <ul className="bp-tags" aria-labelledby="ablation-challenges">
+              <li className="chip">Fixed zones</li>
+              <li className="chip">Multi-needle spacing</li>
+              <li className="chip">Separate fluid delivery</li>
+              <li className="chip">Repeat placements</li>
+              <li className="chip">Heat near critical structures</li>
+            </ul>
           </div>
           <div>
             <h2 className="d">
-              We think the field should work around the patient. <em>So we built one that does.</em>
+              One probe. <em>An adjustable ablation zone.</em>
             </h2>
             <p className="small" style={{ margin: '20px auto 0' }}>
-              Founded by interventional radiologists. Engineered in Houston.
+              RED is designed to let clinicians adjust the zone without spacing multiple needles and deliver fluid
+              through the same probe.
             </p>
-          </div>
-          <div className="bp-tags">
-            <span className="chip">No way to deliver fluid</span>
-            <span className="chip">Repositioning to cover a target</span>
-            <span className="chip">Heat near critical structures</span>
           </div>
         </div>
       </div>
@@ -335,7 +338,8 @@ export const Home = () => (
             Clinicians and engineers. <em>Building in Houston.</em>
           </h2>
           <p className="small" style={{ marginTop: 16 }}>
-            A physician-led team, with board members from Biotex, the Houston device developer building RED.
+            Founded by interventional radiologists. Our board includes members from Biotex, the Houston device developer
+            building RED.
           </p>
         </div>
         <div className="ppl hr">

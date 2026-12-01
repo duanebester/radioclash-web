@@ -425,11 +425,6 @@ main > section:last-child .cells > :nth-last-child(-n + 3) {
   background: var(--page);
   font-size: 12px;
 }
-.chip.serif {
-  font-family: "Inter Tight", system-ui, sans-serif;
-  font-size: 15px;
-  padding: 7px 16px;
-}
 
 /* Split card (match-program style) */
 .split2 {
