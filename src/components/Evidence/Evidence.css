@@ -1,0 +1,111 @@
+.eh {
+  padding: 120px 24px 90px;
+  text-align: center;
+}
+.proof .pics {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 6px;
+  margin-top: 34px;
+}
+.proof .one {
+  margin-top: 34px;
+  height: 150px;
+  object-fit: cover;
+  width: 100%;
+}
+.reg {
+  padding: 80px 24px;
+}
+.regt {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 30px;
+  font-size: 13px;
+}
+.regt td {
+  padding: 16px 12px;
+  border-bottom: 1px solid var(--line);
+  vertical-align: top;
+}
+.regt td:first-child {
+  font-family: "Inter Tight", system-ui, sans-serif;
+  font-size: 17px;
+  font-weight: 500;
+  width: 260px;
+}
+.regt td:last-child {
+  width: 130px;
+  text-align: right;
+  font-size: 11px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+.regt tr.done td:last-child,
+.regt tr.now td:last-child {
+  color: var(--blue);
+}
+.regt tr.now td {
+  background: var(--tint);
+}
+.proof .two {
+  grid-template-columns: 1fr 1fr;
+}
+.proof .wide {
+  grid-template-columns: 2fr 1fr;
+}
+.pubs {
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  gap: 40px;
+  padding: 80px 24px;
+}
+.adv {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+}
+.adv > div {
+  padding: 22px 24px 26px;
+  border-right: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+}
+.adv > div:nth-child(3n) {
+  border-right: 0;
+}
+/* The band above and the footer below already draw these lines. */
+.proof .two {
+  border-top: 0;
+}
+.adv > div:nth-last-child(-n + 3) {
+  border-bottom: 0;
+}
+.adv b {
+  display: block;
+  font-family: "Inter Tight", system-ui, sans-serif;
+  font-weight: 500;
+  font-size: 18px;
+  color: var(--ink);
+  margin: 30px 0 4px;
+}
+.adv span {
+  font-size: 12px;
+  color: var(--muted);
+}
+@media (max-width: 860px) {
+  .pubs,
+  .adv,
+  .proof .two,
+  .proof .wide {
+    grid-template-columns: 1fr;
+  }
+  .regt td:first-child {
+    width: auto;
+  }
+  .adv > div:nth-last-child(-n + 3) {
+    border-bottom: 1px solid var(--line);
+  }
+  .adv > div:last-child {
+    border-bottom: 0;
+  }
+}

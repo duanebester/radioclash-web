@@ -1,0 +1,130 @@
+.ch img {
+  height: 420px;
+}
+.ch .t {
+  padding: 28px 24px 50px;
+}
+.steps .cells {
+  grid-template-columns: repeat(4, 1fr);
+}
+.steps .cells > * {
+  min-height: 220px;
+}
+.steps .cells > :nth-child(n) {
+  border-right: 1px solid var(--line);
+}
+.steps .cells > :last-child {
+  border-right: 0;
+}
+.faq {
+  display: grid;
+  grid-template-columns: 1fr 1.6fr;
+  gap: 40px;
+  padding: 70px 24px;
+}
+@media (max-width: 860px) {
+  .steps .cells {
+    grid-template-columns: 1fr 1fr;
+  }
+  .steps .cells > :nth-child(even) {
+    border-right: 0;
+  }
+  .faq {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+}
+@media (max-width: 600px) {
+  .steps .cells {
+    grid-template-columns: 1fr;
+  }
+  .steps .cells > :nth-child(n) {
+    border-right: 0;
+  }
+  .steps .cells > * {
+    min-height: 0;
+  }
+}
+.steps .n {
+  font-family: "Inter Tight", system-ui, sans-serif;
+  font-weight: 300;
+  letter-spacing: -0.04em;
+  font-size: 52px;
+  color: var(--blue);
+  line-height: 1;
+}
+.form .l {
+  padding: 40px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  min-height: 420px;
+}
+.form .r {
+  padding: 34px;
+  display: grid;
+  gap: 12px;
+  align-content: start;
+}
+.form label {
+  display: grid;
+  gap: 6px;
+  font-size: 12px;
+  color: var(--muted);
+}
+.form input,
+.form select {
+  font:
+    14px "Inter Tight",
+    system-ui,
+    sans-serif;
+  color: var(--ink);
+  background: var(--card);
+  border: 1px solid var(--line);
+  padding: 11px 12px;
+  border-radius: 2px;
+}
+[data-theme="dark"] .form input::placeholder {
+  color: #879aaa;
+  opacity: 1;
+}
+/* Native selects add their own padding and arrow; draw them like the inputs instead. */
+.form select {
+  appearance: none;
+  line-height: normal;
+  padding-right: 36px;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8' fill='none' stroke='%23435E78' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M1 1.5l5 5 5-5'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 14px center;
+  cursor: pointer;
+}
+[data-theme="dark"] .form select {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8' fill='none' stroke='%23A3B5C3' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M1 1.5l5 5 5-5'/%3E%3C/svg%3E");
+}
+.chips2 {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+.chips2 button {
+  font:
+    13px "Inter Tight",
+    system-ui,
+    sans-serif;
+  color: var(--ink);
+  background: none;
+  border: 1px solid var(--line);
+  padding: 7px 12px;
+  cursor: pointer;
+}
+.chips2 button[aria-pressed="true"] {
+  border-color: var(--blue);
+  background: var(--tint);
+  color: var(--blue);
+}
+.form .note a {
+  text-decoration: underline;
+}
+#interest {
+  scroll-margin-top: 68px;
+}

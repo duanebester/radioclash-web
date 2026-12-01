@@ -4,3 +4,9 @@
 
 [build.environment]
   NODE_VERSION = "24"
+
+# Single-page app: every path loads index.html and the client router picks the page.
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
