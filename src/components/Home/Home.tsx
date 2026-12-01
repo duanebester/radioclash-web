@@ -286,7 +286,7 @@ export const Home = () => (
       <div className="frame roadwrap">
         <span className="lab">Path to clearance</span>
         <h2 className="d" style={{ marginTop: 14 }}>
-          Built. Tested. <em>Next: clearance.</em>
+          Built. Tested. <em>Next: Final spin + GLP</em>
         </h2>
         <div className="road">
           {road.map(({ state, when, title, text }) => (
