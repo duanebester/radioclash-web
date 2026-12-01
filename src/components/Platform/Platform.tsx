@@ -62,7 +62,7 @@ export const Platform = () => (
             <h4>
               Single-operator <em className="b">control</em>
             </h4>
-            <p>Designed for the interventional suite, the OR and robotic workflows.</p>
+            <p>Designed for interventional radiology suites and operating rooms.</p>
           </div>
         </div>
       </div>
@@ -146,31 +146,31 @@ export const Platform = () => (
         <div className="ph" style={{ paddingBottom: 30 }}>
           <span className="lab">Platform roadmap</span>
           <h2 className="d" style={{ marginTop: 14 }}>
-            Built to <em>plug in.</em>
+            Current design. <em>Future directions.</em>
           </h2>
         </div>
         <div className="cells">
           <div>
             <span className="wt">
-              Status<b>Core</b>
+              Status<b>Current</b>
             </span>
             <h4>Image-guided</h4>
             <p>Designed for CT- or ultrasound-guided placement.</p>
           </div>
           <div>
             <span className="wt">
-              Status<b>Tested</b>
+              Status<b>Exploring</b>
             </span>
-            <h4>Robot-ready</h4>
-            <p>Co-tested with a leading surgical robotics company in live animal models.</p>
+            <h4>Flexible probe</h4>
+            <p>We’re exploring a flexible probe for potential use in robotic surgery.</p>
           </div>
           <div>
             <span className="wt">
               Status<b>Future</b>
             </span>
-            <h4>Field plus therapy</h4>
+            <h4>Broader PFA applications</h4>
             <p>
-              A patent-protected probe design for delivering therapies into the electroporated zone. Future indication.
+              We’re exploring how the same generator could power a broader range of pulsed field ablation (PFA) devices.
             </p>
           </div>
         </div>

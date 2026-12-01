@@ -66,9 +66,9 @@ const capabilities = [
   },
   {
     icon: <path d="M3 15L15 3M10 3h5v5" />,
-    tag: ['Future', 'IP'],
+    tag: ['Future', 'R&D'],
     title: 'Built to extend',
-    text: 'Patent-protected probe design for delivering therapies into the electroporated zone, and endoscopic probes.',
+    text: 'We’re exploring a flexible version of the RED probe.',
     link: ['/platform#roadmap', 'Roadmap ↗'],
   },
 ]
@@ -376,7 +376,7 @@ export const Home = () => (
           <div className="box y">
             <span style={{ color: 'var(--blue)' }}>✓</span> Designed for:
             <br />· interventional radiology suites
-            <br />· surgical and robotic workflows
+            <br />· operating rooms
             <br />· CT and ultrasound guidance
           </div>
           <div className="box">
