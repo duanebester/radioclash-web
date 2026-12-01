@@ -22,6 +22,7 @@
 <!-- Same layout as generator.svg: label row at y=104/122, drawing in the 100–960 × 165–530 band. -->
 <g transform="translate(4 -30)">
 <path class="l f" d="M715 285Q731 282 743 272H808Q832 272 850 255Q863 249 877 258Q891 272 909 272H954Q978 260 988 270Q996 278 996 295V402Q996 416 983 416H963Q952 416 947 404L932 348Q925 325 899 325H743Q731 310 715 307Z"/>
+<!-- RadioClash mark on the base of the grip, from src/favicon.svg --><path class="l" transform="translate(953.31 312.74) scale(0.0171 -0.0171)" style="stroke-width:99;stroke-linejoin:miter" d="M216 304V1446.62H1194L958.74 924.97H1145.83L837.55 493.38V813.98H616.66L787.88 1318.98H349.19V395.6L835.68 197.21L1364.75 395.6V1435.07L1503.48 1394.41V304L834.97 43.16Z"/>
 <path class="l" d="M968 416V481Q968 501 989 517M981 416V480Q981 497 998 509"/>
 <path class="l f" d="M111 294L126 291H715V301H126Z"/><path class="l" d="M180 291V301M223 291V301"/>
 <circle cx="145" cy="296" r="2" fill="var(--diagram-blue)"/>

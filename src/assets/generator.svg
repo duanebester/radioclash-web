@@ -24,7 +24,7 @@
 <path class="t" d="M540 250V530"/>
 <path class="t" d="M330 190H730L740 215H320Z"/>
 <text class="m" x="530" y="208" text-anchor="middle" style="font-size:10px">INVESTIGATIONAL USE ONLY</text>
-<path class="l" d="M140 285H186V318L163 334L140 318Z"/><path class="l" d="M168 291L156 310H166L158 326L174 304H164Z"/>
+<!-- RadioClash mark, from src/favicon.svg --><path class="l" transform="translate(142.19 328.04) scale(0.0242 -0.0242)" style="stroke-width:91;stroke-linejoin:miter" d="M216 304V1446.62H1194L958.74 924.97H1145.83L837.55 493.38V813.98H616.66L787.88 1318.98H349.19V395.6L835.68 197.21L1364.75 395.6V1435.07L1503.48 1394.41V304L834.97 43.16Z"/>
 <circle class="l" cx="163" cy="470" r="17"/><circle class="t" cx="163" cy="470" r="11"/><path class="l" d="M163 461V469M157 465A8 8 0 1 0 169 465"/>
 <rect class="l f" x="220" y="285" width="300" height="190" rx="3"/>
 <path class="t" d="M240 290V470" opacity=".25"/>
