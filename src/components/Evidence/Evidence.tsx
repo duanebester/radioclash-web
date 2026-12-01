@@ -18,16 +18,16 @@ const regulatory = [
     when: '2026 Q2 · Done',
   },
   {
-    state: 'now',
+    state: 'done',
     title: 'Animal pilot',
     text: 'Non-GLP live pig study with ultrasound and histopathology.',
-    when: '2026 Q3–4 · Now',
+    when: '2026 Q3 · Done',
   },
   {
-    state: '',
+    state: 'now',
     title: 'Final spin + GLP study',
     text: 'Production design and GLP animal study at Bayside Preclinical.',
-    when: '2027',
+    when: '2027 · Now',
   },
   {
     state: '',
@@ -119,7 +119,7 @@ export const Evidence = () => (
             <div>
               <span className="kick">Pilot</span>
               <span className="wt">
-                Status<b>Now</b>
+                Status<b>Done</b>
               </span>
               <h4 style={{ marginTop: 60 }}>Integrated pilot</h4>
               <p>
@@ -128,7 +128,7 @@ export const Evidence = () => (
               </p>
             </div>
             <span className="serif" style={{ fontSize: 56, color: 'var(--blue)', letterSpacing: '-.04em' }}>
-              In progress
+              Completed
             </span>
           </div>
         </div>

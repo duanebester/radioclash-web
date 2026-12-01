@@ -46,6 +46,9 @@
 .regt tr.now td:last-child {
   color: var(--blue);
 }
+.regt tr.now td:last-child {
+  white-space: nowrap;
+}
 .regt tr.now td {
   background: var(--tint);
 }
@@ -107,5 +110,10 @@
   }
   .adv > div:last-child {
     border-bottom: 0;
+  }
+}
+@media (max-width: 380px) {
+  .regt td {
+    padding-inline: 5px;
   }
 }

@@ -87,14 +87,14 @@ const road = [
     text: 'Spin 1 probe and custom generator built with Biotex.',
   },
   {
-    state: 'now',
-    when: 'Now · 2026 Q3–4',
+    state: 'done',
+    when: '2026 Q3',
     title: 'Animal pilot',
     text: 'Live pig study with ultrasound-visible zones and histopathology.',
   },
   {
-    state: '',
-    when: '2027',
+    state: 'now',
+    when: 'Now · 2027 target',
     title: 'Final spin + GLP study',
     text: 'Production design, verification and a GLP animal study.',
   },
