@@ -14,7 +14,7 @@ const specs = [
 
 const comparison = [
   ['Probes', 'Single', 'Multiple', 'Single'],
-  ['Zone', 'Largest, adjustable*', 'Adjustable', 'Fixed'],
+  ['Zone', 'Largest, adjustable*', 'Adjustable', 'Two fixed options'],
   ['Infusion', 'Large volume', 'None', 'Pinpoint'],
 ]
 
@@ -162,7 +162,7 @@ export const Platform = () => (
               Status<b>Exploring</b>
             </span>
             <h4>Flexible probe</h4>
-            <p>We’re exploring a flexible probe for potential use in robotic surgery.</p>
+            <p>We’re exploring a flexible probe for potential use in endoscopy.</p>
           </div>
           <div>
             <span className="wt">

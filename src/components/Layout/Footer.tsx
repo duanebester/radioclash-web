@@ -3,7 +3,7 @@ import { Logo } from './Nav'
 const TickerItems = () => (
   <>
     <span>
-      <b>RED</b> <i>in the 2026 TMC Innovation device accelerator</i>
+      <b>RED</b> <i>in TMC’s 2026 Accelerator for Cancer Medical Devices</i>
     </span>
     <span>
       <b>Adjustable</b> <i>ablation zone from a single probe</i>

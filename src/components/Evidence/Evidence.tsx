@@ -10,7 +10,7 @@ const ultrasounds = [
 ]
 
 const regulatory = [
-  { state: 'done', title: 'FDA Q-Sub', text: '510(k) pre-submission completed.', when: '2021–23 · Done' },
+  { state: 'done', title: 'FDA Q-Sub', text: '510(k) designation.', when: '2021–23 · Done' },
   {
     state: 'done',
     title: 'Integrated system',
@@ -20,13 +20,13 @@ const regulatory = [
   {
     state: 'done',
     title: 'Animal pilot',
-    text: 'Non-GLP live pig study with ultrasound and histopathology.',
+    text: 'Non-GLP live pig study with ultrasound-visible ablation zones and histopathology.',
     when: '2026 Q3 · Done',
   },
   {
     state: 'now',
     title: 'Final spin + GLP study',
-    text: 'Production design and GLP animal study at Bayside Preclinical.',
+    text: 'Production design and GLP animal study.',
     when: '2027 · Now',
   },
   {
@@ -45,6 +45,10 @@ const publications = [
   ],
   ['Melancon M.P. et al. · Radiology', 'IRE with nanoparticle chemotherapy in bone.'],
   ['KEYNOTE-695 · NCT03132675', 'Electroporation-delivered immunotherapy in stage 4 melanoma.'],
+  [
+    'AFFINITY · NCT05890872',
+    'Aliya pulsed electric field ablation before standard-of-care therapy in stage 4 lung cancer; completed 2025.',
+  ],
   ['BackTable Podcast, Ep. 423', 'Next Level Electroporation Therapy: The RadioClash Story (Mar 2024).'],
 ]
 
@@ -156,8 +160,7 @@ export const Evidence = () => (
           </tbody>
         </table>
         <p className="note" style={{ marginTop: 16 }}>
-          Regulatory strategy with leanRAQA; development, testing and manufacturing with Biotex (ISO 13485, FDA
-          registered).
+          Development, testing and manufacturing with Biotex (ISO 13485, FDA registered).
         </p>
       </div>
     </section>

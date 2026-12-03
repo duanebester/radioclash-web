@@ -207,6 +207,8 @@
   font-size: 13px;
   line-height: 1.9;
   margin-left: -1px;
+  /* Side-by-side boxes share a height even when their lists differ in length. */
+  align-self: stretch;
 }
 .fit .box.y {
   background: var(--tint);

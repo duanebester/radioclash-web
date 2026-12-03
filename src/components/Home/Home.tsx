@@ -78,7 +78,7 @@ const road = [
     state: 'done',
     when: '2021–23',
     title: 'Design & FDA Q-Sub',
-    text: 'Prototype, design freeze, IP filings and a 510(k) pre-submission.',
+    text: 'Prototype, design freeze, IP filings and a 510(k) designation.',
   },
   {
     state: 'done',
@@ -90,13 +90,13 @@ const road = [
     state: 'done',
     when: '2026 Q3',
     title: 'Animal pilot',
-    text: 'Live pig study with ultrasound-visible zones and histopathology.',
+    text: 'Live pig study with ultrasound-visible ablation zones and histopathology.',
   },
   {
     state: 'now',
     when: 'Now · 2027 target',
     title: 'Final spin + GLP study',
-    text: 'Production design, verification and a GLP animal study.',
+    text: 'Production design, verification and GLP animal study.',
   },
   { state: '', when: '2028 Q1 target', title: '510(k) submission', text: 'Surgical soft tissue ablation, Class II.' },
 ]
@@ -118,7 +118,7 @@ const news = [
   {
     date: '2026-11',
     label: 'Nov 2026',
-    title: 'TMC Innovation accelerator',
+    title: 'TMC Accelerator for Cancer Medical Devices',
     href: 'https://www.tmc.edu/blog/the-inaugural-accelerator-for-cancer-medical-devices-acmd-cohort-has-been-selected-to-develop-cancer-focused-medical-devices/',
     text: 'RadioClash was selected as one of six companies in the inaugural Accelerator for Cancer Medical Devices cohort in Houston.',
   },
@@ -313,7 +313,6 @@ export const Home = () => (
             <ul className="bp-tags" aria-labelledby="ablation-challenges">
               <li className="chip">Fixed zones</li>
               <li className="chip">Multi-needle spacing</li>
-              <li className="chip">Separate fluid delivery</li>
               <li className="chip">Repeat placements</li>
               <li className="chip">Heat near critical structures</li>
             </ul>
@@ -323,8 +322,8 @@ export const Home = () => (
               One probe. <em>An adjustable ablation zone.</em>
             </h2>
             <p className="small" style={{ margin: '20px auto 0' }}>
-              RED is designed to let clinicians adjust the zone without spacing multiple needles and deliver fluid
-              through the same probe.
+              RED is designed to let clinicians adjust the ablation zone without spacing multiple needles, and irrigate
+              saline through the same probe to minimize heat and improve the safety of electroporation-based ablation.
             </p>
           </div>
         </div>
@@ -377,6 +376,7 @@ export const Home = () => (
             <span style={{ color: 'var(--blue)' }}>✓</span> Designed for:
             <br />· interventional radiology suites
             <br />· operating rooms
+            <br />· open and laparoscopic surgery
             <br />· CT and ultrasound guidance
           </div>
           <div className="box">
