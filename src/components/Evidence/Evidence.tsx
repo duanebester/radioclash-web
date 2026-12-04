@@ -5,8 +5,8 @@ import { Art } from '../Art'
 import './Evidence.css'
 
 const ultrasounds = [
-  { src: us500v, volts: '500 V', side: 'Right', ablation: 1 },
-  { src: us1500v, volts: '1500 V', side: 'Left', ablation: 3 },
+  { src: us500v, volts: '500 V', side: 'Right', caption: 'Cranial ablation in the live pig pilot study.' },
+  { src: us1500v, volts: '1500 V', side: 'Left', caption: 'Ablation 3 in the live pig pilot study.' },
 ]
 
 const regulatory = [
@@ -83,7 +83,7 @@ export const Evidence = () => (
     <section className="proof">
       <div className="frame">
         <div className="cells two">
-          {ultrasounds.map(({ src, volts, side, ablation }) => (
+          {ultrasounds.map(({ src, volts, side, caption }) => (
             <div key={volts}>
               <span className="kick">Ultrasound · live pig kidney</span>
               <span className="wt">
@@ -95,10 +95,10 @@ export const Evidence = () => (
                 svg={src}
                 width="820"
                 height="620"
-                alt={`Schematic of the ${side.toLowerCase()} kidney ultrasound at ${volts}, not to scale`}
+                alt={`Schematic of the ${side.toLowerCase()} kidney ultrasound at ${volts}, traced on a shared depth scale`}
               />
               <h4>{side} kidney</h4>
-              <p>Ablation {ablation} in the live pig pilot study.</p>
+              <p>{caption}</p>
             </div>
           ))}
         </div>
@@ -137,7 +137,7 @@ export const Evidence = () => (
           </div>
         </div>
         <p className="note" style={{ padding: '18px 24px 30px' }}>
-          Schematics, not to scale.
+          Ultrasound tracings share one depth scale in cm. Histology drawing not to scale.
         </p>
       </div>
     </section>
