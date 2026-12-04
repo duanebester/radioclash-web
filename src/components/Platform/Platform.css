@@ -1,0 +1,115 @@
+.ph {
+  padding: 90px 24px 40px;
+}
+.probe img {
+  width: 100%;
+  height: auto;
+}
+.anat {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+}
+.anat > div {
+  padding: 22px 24px 30px;
+  border-right: 1px solid var(--line);
+}
+.anat > div:last-child {
+  border-right: 0;
+}
+.anat h4 {
+  font-family: "Inter Tight", system-ui, sans-serif;
+  font-weight: 400;
+  font-size: 21px;
+  letter-spacing: -0.01em;
+  margin: 10px 0 6px;
+}
+.anat p {
+  font-size: 13px;
+  color: var(--muted);
+  line-height: 1.5;
+}
+.gen .l {
+  position: relative;
+  padding: 0;
+}
+.gen .l img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+.gen .l .tag {
+  position: absolute;
+  left: 18px;
+  top: 18px;
+  background: var(--red);
+  color: #fff;
+  font-size: 10px;
+  letter-spacing: 0.1em;
+  padding: 4px 8px;
+  text-transform: uppercase;
+}
+.gen .r {
+  padding: 34px;
+}
+table.spec {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 22px;
+  font-size: 13px;
+}
+table.spec td {
+  padding: 12px 0;
+  border-bottom: 1px solid var(--line);
+}
+table.spec td:last-child {
+  text-align: right;
+  color: var(--blue);
+  font-size: 15px;
+}
+table.cmp {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+}
+table.cmp th {
+  font-weight: 400;
+  text-align: left;
+  padding: 14px;
+  font-size: 13px;
+  color: var(--muted);
+  border-bottom: 1px solid var(--line);
+}
+table.cmp th.us {
+  color: var(--blue);
+}
+table.cmp td {
+  padding: 16px 14px;
+  border-bottom: 1px solid var(--line);
+}
+table.cmp td.k {
+  color: var(--muted);
+  font-size: 12px;
+}
+table.cmp td.us {
+  color: var(--blue);
+  font-family: "Inter Tight", system-ui, sans-serif;
+  font-size: 17px;
+  background: var(--tint);
+}
+table.cmp td:not(.k):not(.us) {
+  font-size: 17px;
+}
+@media (max-width: 860px) {
+  .anat {
+    grid-template-columns: 1fr;
+  }
+  table.cmp td,
+  table.cmp td.us {
+    font-size: 16px !important;
+    padding: 10px 6px;
+  }
+}
+
+section[id] {
+  scroll-margin-top: 68px;
+}

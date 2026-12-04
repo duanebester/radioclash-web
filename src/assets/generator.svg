@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1060 610" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<defs>
+  
+</defs>
+<style>
+  :root { --diagram-blue: #0864C5; --diagram-muted: #435E78; }
+  .l { stroke: var(--diagram-blue); stroke-width: 1.4; }
+  .t { stroke: var(--diagram-blue); stroke-width: .8; opacity: .55; }
+  .d { stroke: var(--diagram-blue); stroke-width: 1.2; stroke-dasharray: 4 5; }
+  .f { fill: var(--diagram-blue); fill-opacity: .07; }
+  text { font-family: JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 12px; letter-spacing: .08em; fill: var(--diagram-blue); }
+  text.m { fill: var(--diagram-muted); font-size: 11px; }
+</style>
+
+<style>
+  .l { stroke-width: 2.6; }
+  .t { stroke-width: 1.25; }
+  .d { stroke-width: 2; }
+  text { font-size: 16px; }
+  text.m { font-size: 14px; }
+</style>
+<path class="l f" d="M105 251L167 170Q171 165 179 165H891Q899 165 903 170L955 251Q952 250 947 250H113Q108 250 105 251Z"/>
+<path class="l" d="M105 251Q100 257 100 263V522Q100 530 108 530H952Q960 530 960 522V263Q960 257 955 251"/>
+<path class="t" d="M540 250V530"/>
+<path class="t" d="M330 190H730L740 215H320Z"/>
+<text class="m" x="530" y="208" text-anchor="middle" style="font-size:10px">INVESTIGATIONAL USE ONLY</text>
+<!-- RadioClash mark, from src/favicon.svg --><path class="l" transform="translate(142.19 328.04) scale(0.0242 -0.0242)" style="stroke-width:91;stroke-linejoin:miter" d="M216 304V1446.62H1194L958.74 924.97H1145.83L837.55 493.38V813.98H616.66L787.88 1318.98H349.19V395.6L835.68 197.21L1364.75 395.6V1435.07L1503.48 1394.41V304L834.97 43.16Z"/>
+<circle class="l" cx="163" cy="470" r="17"/><circle class="t" cx="163" cy="470" r="11"/><path class="l" d="M163 461V469M157 465A8 8 0 1 0 169 465"/>
+<rect class="l f" x="220" y="285" width="300" height="190" rx="3"/>
+<path class="t" d="M240 290V470" opacity=".25"/>
+<path class="t" d="M260 290V470" opacity=".25"/>
+<path class="t" d="M280 290V470" opacity=".25"/>
+<path class="t" d="M300 290V470" opacity=".25"/>
+<path class="t" d="M320 290V470" opacity=".25"/>
+<path class="t" d="M340 290V470" opacity=".25"/>
+<path class="t" d="M360 290V470" opacity=".25"/>
+<path class="t" d="M380 290V470" opacity=".25"/>
+<path class="t" d="M400 290V470" opacity=".25"/>
+<path class="t" d="M420 290V470" opacity=".25"/>
+<path class="t" d="M440 290V470" opacity=".25"/>
+<path class="t" d="M460 290V470" opacity=".25"/>
+<path class="t" d="M480 290V470" opacity=".25"/>
+<path class="t" d="M500 290V470" opacity=".25"/>
+<path class="t" d="M225 300H515" opacity=".25"/>
+<path class="t" d="M225 320H515" opacity=".25"/>
+<path class="t" d="M225 340H515" opacity=".25"/>
+<path class="t" d="M225 360H515" opacity=".25"/>
+<path class="t" d="M225 380H515" opacity=".25"/>
+<path class="t" d="M225 400H515" opacity=".25"/>
+<path class="t" d="M225 420H515" opacity=".25"/>
+<path class="t" d="M225 440H515" opacity=".25"/>
+<path class="t" d="M225 460H515" opacity=".25"/>
+<path class="l" d="M232 340H262L268 332L274 340H284L290 300L297 356L303 340H360L366 332L372 340H382L388 300L395 356L401 340H458L464 332L470 340H480L486 300L493 356L499 340H510"/>
+<path class="l" d="M312 430V400H318V430V448H324V430H332V404H338V430V446H344V430"/>
+<path class="d" d="M316 362V392" opacity=".6"/>
+<path class="l" d="M410 430V400H416V430V448H422V430H430V404H436V430V446H442V430"/>
+<path class="d" d="M414 362V392" opacity=".6"/>
+<text x="232" y="463" style="font-size:10px">SYNC R–R′ · BIPHASIC</text>
+<rect class="l" x="600" y="300" width="320" height="170" rx="85"/>
+<rect class="l f" x="622" y="318" width="276" height="134" rx="67"/>
+<circle class="l" cx="690" cy="365" r="17"/><circle cx="690" cy="365" r="7" fill="var(--diagram-blue)"/>
+<circle class="l" cx="690" cy="410" r="13"/><circle class="t" cx="690" cy="410" r="5"/>
+<circle class="l" cx="760" cy="365" r="17"/><circle cx="760" cy="365" r="7" fill="var(--diagram-blue)"/>
+<circle class="l" cx="760" cy="410" r="13"/><circle class="t" cx="760" cy="410" r="5"/>
+<circle class="l" cx="830" cy="365" r="17"/><circle cx="830" cy="365" r="7" fill="var(--diagram-blue)"/>
+<circle class="l" cx="830" cy="410" r="13"/><circle class="t" cx="830" cy="410" r="5"/>
+<circle class="t" cx="656" cy="385" r="4"/>
+<circle class="t" cx="725" cy="345" r="4"/>
+<circle class="t" cx="795" cy="345" r="4"/>
+<circle class="t" cx="725" cy="430" r="4"/>
+<circle class="t" cx="795" cy="430" r="4"/>
+<circle class="t" cx="864" cy="385" r="4"/>
+<circle cx="220" cy="285" r="3.5" fill="var(--diagram-blue)"/><path class="t" d="M220 285L120 110"/><text x="126" y="104" text-anchor="start">01 · PROGRAMMABLE GENERATOR</text><text class="m" x="126" y="122" text-anchor="start">Reversible · irreversible modes</text>
+<circle cx="760" cy="300" r="3.5" fill="var(--diagram-blue)"/><path class="t" d="M760 300L940 110"/><text x="934" y="104" text-anchor="end">02 · CONNECTOR PANEL</text><text class="m" x="934" y="122" text-anchor="end">Built with Biotex, Houston</text>
+<path class="l" d="M14 36V14H36"/>
+<path class="l" d="M1046 36V14H1024"/>
+<path class="l" d="M14 574V596H36"/>
+<path class="l" d="M1046 574V596H1024"/>
+</svg>
