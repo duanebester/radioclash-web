@@ -42,10 +42,8 @@
 <ellipse class="f" cx="430" cy="321.2" rx="212.8" ry="198.8"/>
 <ellipse class="d" cx="430" cy="321.2" rx="212.8" ry="198.8"/>
 <path class="l" d="M430 271V310" stroke-width="5"/>
-<path class="t" d="M217.2 536V548M642.8 536V548M217.2 542H642.8"/>
-<text class="m" x="430" y="564" text-anchor="middle">≈ 1.5 × 1.4 cm</text>
 <text x="88" y="60" style="font-size:15px">1500 V</text>
-<text class="m" x="88" y="80">TRACED · SHARED DEPTH SCALE</text>
+<text class="m" x="88" y="80">TRACED FROM ULTRASOUND</text>
 <path class="l" d="M14 36V14H36"/>
 <path class="l" d="M806 36V14H784"/>
 <path class="l" d="M14 584V606H36"/>

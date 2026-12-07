@@ -1,13 +1,8 @@
 import histology from '../../assets/histology.svg?raw'
-import us500v from '../../assets/us-500v.svg?raw'
+import skeletalMuscle from '../../assets/skeletal-muscle.svg?raw'
 import us1500v from '../../assets/us-1500v.svg?raw'
 import { Art } from '../Art'
 import './Evidence.css'
-
-const ultrasounds = [
-  { src: us500v, volts: '500 V', side: 'Right', caption: 'Cranial ablation in the live pig pilot study.' },
-  { src: us1500v, volts: '1500 V', side: 'Left', caption: 'Ablation 3 in the live pig pilot study.' },
-]
 
 const regulatory = [
   { state: 'done', title: 'FDA Q-Sub', text: '510(k) designation.', when: '2021–23 · Done' },
@@ -83,31 +78,39 @@ export const Evidence = () => (
     <section className="proof">
       <div className="frame">
         <div className="cells two">
-          {ultrasounds.map(({ src, volts, side, caption }) => (
-            <div key={volts}>
-              <span className="kick">Ultrasound · live pig kidney</span>
-              <span className="wt">
-                Voltage<b>{volts}</b>
-              </span>
-              <Art
-                className="art"
-                style={{ marginTop: 30 }}
-                svg={src}
-                width="820"
-                height="620"
-                alt={`Schematic of the ${side.toLowerCase()} kidney ultrasound at ${volts}, traced on a shared depth scale`}
-              />
-              <h4>{side} kidney</h4>
-              <p>{caption}</p>
-            </div>
-          ))}
+          <div>
+            <span className="kick">Gross pathology · live pig</span>
+            <Art
+              className="art"
+              style={{ marginTop: 30, aspectRatio: '820 / 620', objectFit: 'contain' }}
+              svg={skeletalMuscle}
+              width="1060"
+              height="680"
+              alt="Schematic of the skeletal muscle specimen showing the outlined ablation zone and the separate probe insertion injury"
+            />
+            <h4>Skeletal muscle ablation</h4>
+            <p>A day-of-treatment specimen shows the outlined ablation zone and the separate probe insertion injury.</p>
+          </div>
+          <div>
+            <span className="kick">Ultrasound · live pig kidney</span>
+            <span className="wt">
+              Voltage<b>1500 V</b>
+            </span>
+            <Art
+              className="art"
+              style={{ marginTop: 30 }}
+              svg={us1500v}
+              width="820"
+              height="620"
+              alt="Schematic of the left kidney ultrasound at 1500 V with the ablation zone outlined"
+            />
+            <h4>Left kidney</h4>
+            <p>Ablation 3 in the live pig pilot study.</p>
+          </div>
         </div>
         <div className="cells hr wide">
           <div>
             <span className="kick">Histopathology · H&amp;E</span>
-            <span className="wt">
-              Lesion<b>15.0 × 9.2 mm</b>
-            </span>
             <Art
               className="art"
               style={{ marginTop: 30 }}
@@ -137,7 +140,7 @@ export const Evidence = () => (
           </div>
         </div>
         <p className="note" style={{ padding: '18px 24px 30px' }}>
-          Ultrasound tracings share one depth scale in cm. Histology drawing not to scale.
+          Skeletal muscle and liver schematics are not to scale.
         </p>
       </div>
     </section>

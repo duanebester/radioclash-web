@@ -26,11 +26,6 @@
 </g>
 <circle class="l" cx="440" cy="330" r="20"/>
 <ellipse class="l" cx="446" cy="440" rx="28" ry="36"/>
-<path class="t" d="M320 577H560M320 569V585M560 569V585"/>
-<text x="440" y="599" text-anchor="middle">9.2 mm</text>
-<path class="t" d="M250 165V555M242 165H258M242 555H258"/>
-<text x="236" y="364" text-anchor="end">15.0 mm</text>
-<path class="l" d="M60 640H190" stroke-width="3"/><text class="m" x="60" y="628">5 MM</text>
 <text x="40" y="44">H&amp;E · LIVE PIG · LIVER</text><text class="m" x="40" y="62">Full slide section</text>
 <circle cx="500" cy="240" r="3.5" fill="var(--diagram-blue)"/><path class="t" d="M500 240L700 95"/><text x="706" y="89" text-anchor="start">01 · ABLATION ZONE</text><text class="m" x="706" y="107" text-anchor="start">Sharp margin to healthy tissue</text>
 <circle cx="580" cy="420" r="3.5" fill="var(--diagram-blue)"/><path class="t" d="M580 420L860 360"/><text x="866" y="354" text-anchor="start">02 · TRANSITION RIM</text><text class="m" x="866" y="372" text-anchor="start">Congested margin</text>
