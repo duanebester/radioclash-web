@@ -102,7 +102,7 @@ export const Evidence = () => (
               svg={us1500v}
               width="820"
               height="620"
-              alt="Schematic of the left kidney ultrasound at 1500 V with the ablation zone outlined"
+              alt="Schematic of the left kidney ultrasound at 1500 V with the probe echo labeled and the ablation zone outlined"
             />
             <h4>Left kidney</h4>
             <p>Ablation 3 in the live pig pilot study.</p>
@@ -140,7 +140,7 @@ export const Evidence = () => (
           </div>
         </div>
         <p className="note" style={{ padding: '18px 24px 30px' }}>
-          Skeletal muscle and liver schematics are not to scale.
+          Schematics are not to scale.
         </p>
       </div>
     </section>
