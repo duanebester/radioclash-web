@@ -1,5 +1,5 @@
 .ph {
-  padding: 90px 24px 40px;
+  padding: clamp(36px, 5vw, 60px) 24px 40px;
 }
 .probe img {
   width: 100%;
