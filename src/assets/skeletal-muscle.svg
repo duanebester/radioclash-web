@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1060 680" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<title>Skeletal muscle ablation zone</title>
+<desc>Gross specimen schematic. A dashed outline marks the treatment area. The probe tract and surrounding insertion injury are identified separately. Not to scale.</desc>
+<style>
+  :root { --diagram-blue: #0864C5; --diagram-muted: #435E78; }
+  .l { stroke: var(--diagram-blue); stroke-width: 1.4; }
+  .t { stroke: var(--diagram-blue); stroke-width: .8; opacity: .65; }
+  .d { stroke: var(--diagram-blue); stroke-width: 1.2; stroke-dasharray: 4 4; }
+  text { font-family: JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 18px; letter-spacing: .08em; fill: var(--diagram-blue); }
+  text.m { fill: var(--diagram-muted); font-size: 16px; }
+</style>
+<defs>
+  <!-- The specimen and treatment boundary are traced in the same coordinate space from Figure 22. -->
+  <path id="muscle" d="M385 131C397 127 409 132 422 130C427 120 437 114 452 115C463 115 474 110 486 113C497 116 504 128 511 134C522 138 530 144 536 159C546 174 545 188 555 204C565 218 563 231 568 246C571 261 577 272 583 284C590 298 595 310 596 331C598 355 593 365 579 373C552 386 507 391 477 383C451 376 423 360 407 343C390 324 388 299 374 281C363 266 353 247 348 228C341 206 341 185 352 170C364 153 373 148 385 131Z"/>
+  <pattern id="fibers" width="21" height="22" patternUnits="userSpaceOnUse" patternTransform="rotate(-20)">
+    <path d="M4 1q2 4 1 8m9 3q1 5-1 8M1 17h0m17-13h0" stroke="var(--diagram-blue)" stroke-width=".6" opacity=".36"/>
+  </pattern>
+  <pattern id="zone-speckle" width="9" height="11" patternUnits="userSpaceOnUse">
+    <path d="M1 3h0m5 5h0M8 1h0" stroke="var(--diagram-blue)" stroke-width=".8" opacity=".48"/>
+  </pattern>
+</defs>
+
+<text x="40" y="48">GROSS PATHOLOGY · SKELETAL MUSCLE</text>
+<text class="m" x="40" y="73">Preclinical · day of treatment</text>
+
+<g transform="matrix(1.85 0 0 1.85 -473 -99)">
+  <use href="#muscle" fill="var(--diagram-blue)" fill-opacity=".06" stroke="var(--diagram-blue)" stroke-width=".9"/>
+  <use href="#muscle" fill="url(#fibers)"/>
+  <path d="M390 163C401 184 415 204 425 222C438 247 444 266 465 291" stroke="var(--diagram-muted)" stroke-width="8" opacity=".18"/>
+  <path d="M390 163C401 184 415 204 425 222C438 247 444 266 465 291" stroke="var(--diagram-muted)" stroke-width="1.1"/>
+  <path class="d" d="M415 294C419 286 416 276 425 272C433 267 439 281 449 276C457 271 460 290 468 297C477 306 486 309 495 304C507 298 508 284 522 291C535 299 542 310 550 318C558 324 566 318 573 326C580 333 592 337 596 336C597 355 591 366 579 373C551 385 508 390 478 382C465 374 455 375 446 367C436 359 431 347 423 336C416 326 406 309 415 294Z" fill="url(#zone-speckle)"/>
+</g>
+
+<g fill="var(--diagram-blue)">
+  <circle cx="313" cy="312" r="3.4"/>
+  <circle cx="489" cy="515" r="3.4"/>
+</g>
+<path class="t" d="M313 312L646 240H688M489 515L646 468H688"/>
+<text x="704" y="236">01 · PROBE TRACT</text>
+<text class="m" x="704" y="262">Insertion injury around tract</text>
+<text x="704" y="464">02 · ABLATION ZONE</text>
+<text class="m" x="704" y="490">Dashed treatment boundary</text>
+
+<text class="m" x="40" y="640">SCHEMATIC · NOT TO SCALE</text>
+<path class="l" d="M14 36V14H36M1046 36V14H1024M14 644V666H36M1046 644V666H1024"/>
+</svg>

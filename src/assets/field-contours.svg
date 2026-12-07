@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 480" preserveAspectRatio="none" fill="none">
+  <defs>
+    <linearGradient id="fade" gradientUnits="userSpaceOnUse" x1="0" x2="1200">
+      <stop stop-color="#0D84FF" stop-opacity="0"/>
+      <stop offset=".23" stop-color="#0D84FF" stop-opacity=".36"/>
+      <stop offset=".5" stop-color="#0D84FF" stop-opacity=".08"/>
+      <stop offset=".77" stop-color="#0D84FF" stop-opacity=".36"/>
+      <stop offset="1" stop-color="#0D84FF" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="edge" x2="0" y2="1">
+      <stop stop-color="white" stop-opacity="0"/>
+      <stop offset=".2" stop-color="white"/>
+      <stop offset=".8" stop-color="white"/>
+      <stop offset="1" stop-color="white" stop-opacity="0"/>
+    </linearGradient>
+    <mask id="vertical"><rect width="1200" height="480" fill="url(#edge)"/></mask>
+  </defs>
+  <g stroke="url(#fade)" stroke-width="1.25" mask="url(#vertical)">
+    <path d="M-40 392C138 414 208 313 263 202S402 38 548 42C702 46 710 133 842 167S1058 125 1240 25"/>
+    <path d="M-40 423C155 443 239 342 292 228S426 75 555 78C706 82 725 162 837 195S1077 159 1240 67"/>
+    <path d="M-40 456C179 470 264 368 324 253S453 111 563 113C706 116 741 194 835 224S1097 191 1240 111"/>
+    <path d="M-40 487C200 506 290 395 355 278S476 146 572 149C710 153 752 225 831 252S1112 224 1240 154"/>
+    <path d="M-40 522C221 539 320 426 385 306S503 182 582 185C714 189 768 259 830 279S1130 258 1240 196"/>
+  </g>
+</svg>

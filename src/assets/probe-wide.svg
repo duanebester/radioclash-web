@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1060 428" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<defs>
+</defs>
+<style>
+  :root { --diagram-blue: #0864C5; --diagram-muted: #435E78; }
+  .l { stroke: var(--diagram-blue); stroke-width: 1.4; }
+  .t { stroke: var(--diagram-blue); stroke-width: .8; opacity: .55; }
+  .d { stroke: var(--diagram-blue); stroke-width: 1.2; stroke-dasharray: 4 5; }
+  .f { fill: var(--diagram-blue); fill-opacity: .07; }
+  text { font-family: JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 12px; letter-spacing: .08em; fill: var(--diagram-blue); }
+  text.m { fill: var(--diagram-muted); font-size: 11px; }
+</style>
+
+<style>
+  .l { stroke-width: 2.6; }
+  .t { stroke-width: 1.25; }
+  .d { stroke-width: 2; }
+  text { font-size: 16px; }
+  text.m { font-size: 14px; }
+</style>
+<style>
+  @media (width > 858px) {
+    .l { stroke-width: 1.37; }
+    .t { stroke-width: .66; }
+    .d { stroke-width: 1.05; stroke-dasharray: 2.1 2.64; }
+    text { font-size: 8.4px; }
+    text.m { font-size: 7.4px; }
+    g circle[r="3.5"] { r: 1.85; }
+  }
+</style>
+<g transform="translate(48 19) scale(.91) translate(0 -120)">
+<path class="l f" d="M715 285Q731 282 743 272H808Q832 272 850 255Q863 249 877 258Q891 272 909 272H954Q978 260 988 270Q996 278 996 295V402Q996 416 983 416H963Q952 416 947 404L932 348Q925 325 899 325H743Q731 310 715 307Z"/>
+<!-- RadioClash mark on the base of the grip, from src/favicon.svg --><path class="l" transform="translate(953.31 312.74) scale(0.0171 -0.0171)" style="stroke-width:99;stroke-linejoin:miter" d="M216 304V1446.62H1194L958.74 924.97H1145.83L837.55 493.38V813.98H616.66L787.88 1318.98H349.19V395.6L835.68 197.21L1364.75 395.6V1435.07L1503.48 1394.41V304L834.97 43.16Z"/>
+<path class="l" d="M968 416V481Q968 501 989 517M981 416V480Q981 497 998 509"/>
+<path class="l f" d="M111 294L126 291H715V301H126Z"/><path class="l" d="M180 291V301M223 291V301"/>
+<circle cx="145" cy="296" r="2" fill="var(--diagram-blue)"/>
+<circle cx="155" cy="296" r="2" fill="var(--diagram-blue)"/>
+<circle cx="165" cy="296" r="2" fill="var(--diagram-blue)"/>
+<circle cx="175" cy="296" r="2" fill="var(--diagram-blue)"/>
+<ellipse class="d" cx="160" cy="296" rx="106" ry="42" opacity="1"/>
+<ellipse class="d" cx="160" cy="296" rx="78" ry="31" opacity="0.7"/>
+<ellipse class="d" cx="160" cy="296" rx="49" ry="20" opacity="0.5"/>
+<circle cx="158" cy="296" r="3.5" fill="var(--diagram-blue)"/><path class="t" d="M158 296L116 164"/><text x="122" y="158" text-anchor="start">01 · INFUSION PORES</text><text class="m" x="122" y="176" text-anchor="start">Saline irrigation · large volume</text>
+<circle cx="897" cy="309" r="3.5" fill="var(--diagram-blue)"/><path class="t" d="M897 309L930 164"/><text x="924" y="158" text-anchor="end">02 · HANDPIECE</text><text class="m" x="924" y="176" text-anchor="end">Single-operator control</text>
+<circle cx="160" cy="338" r="3.5" fill="var(--diagram-blue)"/><path class="t" d="M160 338L160 441"/><text x="166" y="435" text-anchor="start">03 · ADJUSTABLE ABLATION ZONE</text><text class="m" x="166" y="453" text-anchor="start">Schematic · not to scale</text>
+</g>
+<path class="l" d="M26 48V26H48"/>
+<path class="l" d="M1034 48V26H1012"/>
+<path class="l" d="M26 380V402H48"/>
+<path class="l" d="M1034 380V402H1012"/>
+</svg>
