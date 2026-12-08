@@ -1,0 +1,15 @@
+#!/usr/bin/env bash
+set -euo pipefail
+cd "$(dirname "${BASH_SOURCE[0]}")/.."
+
+step() { echo "==> $1"; SECONDS=0; }
+done_step() { echo "    done in ${SECONDS}s"; }
+
+step "Node $(node --version), npm $(npm --version)"
+done_step
+
+# npm install reuses node_modules restored from a stale snapshot and does not
+# rewrite package-lock.json when it already matches package.json.
+step "Installing npm dependencies"
+npm install --no-audit --no-fund --prefer-offline
+done_step
