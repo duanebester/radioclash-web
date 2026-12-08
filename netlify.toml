@@ -3,7 +3,7 @@
   publish = "dist"
 
 [build.environment]
-  NODE_VERSION = "24"
+  NODE_VERSION = "26"
 
 # Single-page app: every path loads index.html and the client router picks the page.
 [[redirects]]
