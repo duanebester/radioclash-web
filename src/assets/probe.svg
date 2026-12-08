@@ -26,14 +26,12 @@
 <path class="l" d="M968 416V481Q968 501 989 517M981 416V480Q981 497 998 509"/>
 <path class="l f" d="M111 294L126 291H715V301H126Z"/><path class="l" d="M180 291V301M223 291V301"/>
 <circle cx="145" cy="296" r="2" fill="var(--diagram-blue)"/>
-<circle cx="155" cy="296" r="2" fill="var(--diagram-blue)"/>
-<circle cx="165" cy="296" r="2" fill="var(--diagram-blue)"/>
 <circle cx="175" cy="296" r="2" fill="var(--diagram-blue)"/>
 <ellipse class="d" cx="160" cy="296" rx="106" ry="42" opacity="1"/>
 <ellipse class="d" cx="160" cy="296" rx="78" ry="31" opacity="0.7"/>
 <ellipse class="d" cx="160" cy="296" rx="49" ry="20" opacity="0.5"/>
 </g>
-<circle cx="162" cy="266" r="3.5" fill="var(--diagram-blue)"/><path class="t" d="M162 266L120 110"/><text x="126" y="104" text-anchor="start">01 · INFUSION PORES</text><text class="m" x="126" y="122" text-anchor="start">Saline irrigation · large volume</text>
+<circle cx="149" cy="266" r="3.5" fill="var(--diagram-blue)"/><path class="t" d="M149 266L120 110"/><text x="126" y="104" text-anchor="start">01 · INFUSION PORES</text><text class="m" x="126" y="122" text-anchor="start">Saline irrigation · large volume</text>
 <circle cx="901" cy="279" r="3.5" fill="var(--diagram-blue)"/><path class="t" d="M901 279L940 110"/><text x="934" y="104" text-anchor="end">02 · HANDPIECE</text><text class="m" x="934" y="122" text-anchor="end">Single-operator control</text>
 <circle cx="164" cy="308" r="3.5" fill="var(--diagram-blue)"/><path class="t" d="M164 308L120 500"/><text x="126" y="512" text-anchor="start">03 · ADJUSTABLE ABLATION ZONE</text><text class="m" x="126" y="530" text-anchor="start">Schematic · not to scale</text>
 <path class="l" d="M14 36V14H36"/>
